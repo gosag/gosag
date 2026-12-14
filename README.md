@@ -1,16 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1a1442,100:0d0d1a&height=200&section=header&text=Hi%2C%20I%27m%20Gosa&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Full-stack%20developer%20building%20real-time%2C%20AI-powered%20products.&descSize=17&descColor=B9B5E8&descAlignY=64" alt="Hi, I'm Gosa" width="100%" />
+<img src="./assets/header.svg" alt="Hi, I'm Gosa — Full-stack developer" width="100%" />
 
-<img src="https://img.shields.io/badge/MERN_stack-3A3487?style=for-the-badge" alt="MERN stack" />
-<img src="https://img.shields.io/badge/TypeScript-1D4F91?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/AI_integrations-7A4310?style=for-the-badge" alt="AI integrations" />
-<img src="https://img.shields.io/badge/Real--time-7D2438?style=for-the-badge" alt="Real-time" />
-<img src="https://img.shields.io/badge/Open_to_remote_roles-14532D?style=for-the-badge" alt="Open to remote roles" />
-
-<sub>3rd-year engineering student · ASTU, Ethiopia</sub>
-
-<br/><br/>
+<br/>
 
 <a href="https://gosagirma.me"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/gosa-girma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -46,6 +38,6 @@
 </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gosag&bg_color=14122B&color=C9C5FF&line=6C63FF&point=FFFFFF&area=true&area_color=6C63FF&hide_border=true&radius=14&custom_title=Contribution%20Activity" alt="Contribution activity" width="100%" />
+
 
 </div>
