@@ -1,200 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,50:1a1040,100:0d0d1a&height=140&section=header&text=Gosa%20Girma&fontSize=42&fontColor=ffffff&fontAlignY=65&desc=Full-Stack%20Developer%20%E2%80%94%20MERN%20%7C%20TypeScript%20%7C%20AI&descAlignY=85&descSize=16&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1a1442,100:0d0d1a&height=200&section=header&text=Hi%2C%20I%27m%20Gosa&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Full-stack%20developer%20building%20real-time%2C%20AI-powered%20products.&descSize=17&descColor=B9B5E8&descAlignY=64" alt="Hi, I'm Gosa" width="100%" />
 
-<br/>
+<img src="https://img.shields.io/badge/MERN_stack-3A3487?style=for-the-badge" alt="MERN stack" />
+<img src="https://img.shields.io/badge/TypeScript-1D4F91?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/AI_integrations-7A4310?style=for-the-badge" alt="AI integrations" />
+<img src="https://img.shields.io/badge/Real--time-7D2438?style=for-the-badge" alt="Real-time" />
+<img src="https://img.shields.io/badge/Open_to_remote_roles-14532D?style=for-the-badge" alt="Open to remote roles" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Building+products+I'd+actually+use.;Real+auth.+Real-time.+Real+AI.;Self-taught+%E2%86%92+Production-deployed.;Open+to+remote+roles+worldwide." alt="Typing SVG" />
-
-<br/>
-
-<a href="https://gosagirma.me"><img src="https://img.shields.io/badge/Portfolio-gosagirma.me-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/gosa-girma"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-&nbsp;
-<a href="https://x.com/GosaGirma110026"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-&nbsp;
-<a href="mailto:gosagirma441@gmail.com"><img src="https://img.shields.io/badge/Email-gosagirma441@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=gosag&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<!--  ╔══════════════════════════════╗
-      ║        ABOUT ME              ║
-      ╚══════════════════════════════╝  -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1040,100:0d0d1a&height=2&width=100%" />
-
-<table border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td width="60%" valign="top">
-
-<h2>👤 &nbsp;About Me</h2>
-
-<blockquote>
-<em>"I don't build tutorial projects.<br/>I build things worth shipping."</em>
-</blockquote>
-
-I'm a **full-stack developer** and third-year engineering student at **Adama Science and Technology University**, Ethiopia — but most of what I know, I built my way into, project by project.
-
-My work sits at the intersection of **real-time systems**, **auth architecture**, and **AI integration**. Not demo-level features — I'm talking JWT + OAuth flows, Socket.io presence tracking across multi-user workspaces, and Gemini-powered engines that actually respond to user context.
-
-My rule is simple: **if I wouldn't use it myself, I don't build it.**
-
-<br/>
-
-
-
-</td>
-<td width="5%"></td>
-<td width="35%" valign="top" align="center">
-
-<br/><br/><br/>
-
-```
-  ┌─────────────────────────┐
-  │                         │
-  │   Self-taught           │
-  │   → Production          │
-  │                         │
-  │   3 projects shipped    │
-  │   Real auth flows       │
-  │   Real-time collab      │
-  │   AI integrations       │
-  │                         │
-  │   Currently: Open       │
-  │   to remote roles       │
-  │                         │
-  └─────────────────────────┘
-```
-
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=for-the-badge&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-<br/>
-
-<!--  ╔══════════════════════════════╗
-      ║        TECH STACK            ║
-      ╚══════════════════════════════╝  -->
-
-<h2 align="center">🛠️ &nbsp;Tech Stack</h2>
-
-<p align="center"><em>The tools I actually ship with — not just list on a resume.</em></p>
-
-<br/>
-
-<div align="center">
-
-<table border="0">
-<tr>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=react" width="48"/><br/>
-  <sub><b>React</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=ts" width="48"/><br/>
-  <sub><b>TypeScript</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br/>
-  <sub><b>Tailwind CSS</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=vite" width="48"/><br/>
-  <sub><b>Vite</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br/>
-  <sub><b>Node.js</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=express" width="48"/><br/>
-  <sub><b>Express</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br/>
-  <sub><b>MongoDB</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=git" width="48"/><br/>
-  <sub><b>Git</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=github" width="48"/><br/>
-  <sub><b>GitHub</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=vscode" width="48"/><br/>
-  <sub><b>VS Code</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=postman" width="48"/><br/>
-  <sub><b>Postman</b></sub>
-</td>
-<td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=vercel" width="48"/><br/>
-  <sub><b>Vercel</b></sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- Specialties row -->
-<p>
-<img src="https://img.shields.io/badge/Socket.io-Real--time_Collab-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/JWT-Auth_Flows-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Google_OAuth-SSO-4285F4?style=flat-square&logo=google&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Gemini_API-AI_Integration-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Cloudinary-Media_Storage-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Render-Backend_Deploy-46E3B7?style=flat-square&logo=render&logoColor=000" />
-</p>
-
-</div>
-
-<br/>
-
----
-
-
-<div align="center">
-
-<h3>Let's build something together</h3>
-
-<p>I'm actively looking for <strong>remote full-stack roles</strong>.<br/>
-If you're building something ambitious and need someone who ships — let's talk.</p>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/gosa-girma"><img src="https://img.shields.io/badge/LinkedIn-Message%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-&nbsp;
-<a href="mailto:gosagirma441@gmail.com"><img src="https://img.shields.io/badge/Email-gosagirma441@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-&nbsp;
-<a href="https://gosagirma.me"><img src="https://img.shields.io/badge/Portfolio-gosagirma.me-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<sub>3rd-year engineering student · ASTU, Ethiopia</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,50:1a1040,100:0d0d1a&height=100&section=footer" />
+<a href="https://gosagirma.me"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/gosa-girma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/GosaGirma110026"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="mailto:gosagirma441@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<h3>🛠️ Tech Stack</h3>
+
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,vite,nodejs,express,mongodb,docker,git,vercel&theme=dark&perline=10" alt="Tech stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Socket.io-Real--time-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
+<img src="https://img.shields.io/badge/JWT_+_Google_OAuth-Auth-4285F4?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT and Google OAuth" />
+<img src="https://img.shields.io/badge/Gemini_API-AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+
+<br/><br/>
+
+<h3>📊 On GitHub</h3>
+
+<img src="https://streak-stats.demolab.com?user=gosag&background=14122B&border=2B2656&ring=6C63FF&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9C5FF&sideLabels=A9A4D6&dates=8F8AC4&stroke=2B2656&border_radius=14" alt="GitHub streak" width="100%" />
+
+<table border="0" cellspacing="0" cellpadding="4">
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=gosag&show_icons=true&count_private=true&bg_color=14122B&border_color=2B2656&title_color=A5A0FF&icon_color=6C63FF&text_color=C9C5FF&border_radius=14" alt="GitHub stats" width="100%" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gosag&layout=compact&langs_count=6&bg_color=14122B&border_color=2B2656&title_color=A5A0FF&text_color=C9C5FF&border_radius=14" alt="Top languages" width="100%" />
+</td>
+</tr>
+</table>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gosag&bg_color=14122B&color=C9C5FF&line=6C63FF&point=FFFFFF&area=true&area_color=6C63FF&hide_border=true&radius=14&custom_title=Contribution%20Activity" alt="Contribution activity" width="100%" />
 
 </div>
