@@ -13,31 +13,29 @@
 
 <h3>🛠️ Tech Stack</h3>
 
-<img src="https://skillicons.dev/icons?i=react,ts,tailwind,vite,nodejs,express,mongodb,docker,git,vercel&theme=dark&perline=10" alt="Tech stack" />
+<p align="center">
+<img src="https://cdn.simpleicons.org/react/6C63FF" width="42" height="42" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/6C63FF" width="42" height="42" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/6C63FF" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vite/6C63FF" width="42" height="42" alt="Vite" title="Vite" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/nodedotjs/6C63FF" width="42" height="42" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/express/6C63FF" width="42" height="42" alt="Express" title="Express" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mongodb/6C63FF" width="42" height="42" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/socketdotio/6C63FF" width="42" height="42" alt="Socket.io" title="Socket.io" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/docker/6C63FF" width="42" height="42" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/6C63FF" width="42" height="42" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vercel/6C63FF" width="42" height="42" alt="Vercel" title="Vercel" />
+</p>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Socket.io-Real--time-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
-<img src="https://img.shields.io/badge/JWT_+_Google_OAuth-Auth-4285F4?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT and Google OAuth" />
-<img src="https://img.shields.io/badge/Gemini_API-AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
-
-<br/><br/>
+<br/>
 
 <h3>📊 On GitHub</h3>
 
-<img src="https://streak-stats.demolab.com?user=gosag&background=14122B&border=2B2656&ring=6C63FF&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9C5FF&sideLabels=A9A4D6&dates=8F8AC4&stroke=2B2656&border_radius=14" alt="GitHub streak" width="100%" />
+<img src="https://streak-stats.demolab.com?user=gosag&background=14122B&border=2B2656&ring=6C63FF&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9C5FF&sideLabels=A9A4D6&dates=8F8AC4&stroke=2B2656&border_radius=14" alt="GitHub contributions and streak" width="75%" />
 
-<table border="0" cellspacing="0" cellpadding="4">
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gosag&show_icons=true&count_private=true&bg_color=14122B&border_color=2B2656&title_color=A5A0FF&icon_color=6C63FF&text_color=C9C5FF&border_radius=14" alt="GitHub stats" width="100%" />
-</td>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gosag&layout=compact&langs_count=6&bg_color=14122B&border_color=2B2656&title_color=A5A0FF&text_color=C9C5FF&border_radius=14" alt="Top languages" width="100%" />
-</td>
-</tr>
-</table>
+<br/><br/>
 
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,50:1a1442,100:0d0d1a&height=90&section=footer" alt="" width="100%" />
 
 </div>
