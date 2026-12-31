@@ -1,47 +1,281 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Hi, I'm Gosa. Full-stack developer building real-time, AI-powered products.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="320" viewBox="0 0 860 320" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Gosa</title>
+  <desc id="desc">Full-stack developer building real-time, AI-powered products. Open to work. 3rd-year engineering student at ASTU, Ethiopia.</desc>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+
+    .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+    .pop  { animation: pop .8s cubic-bezier(.3,1.5,.5,1) both; transform-box: fill-box; transform-origin: center; }
+    .blink { animation: blink 1s steps(1) infinite; }
+
+    .d1 { animation-delay: .05s; } .d2 { animation-delay: .15s; } .d3 { animation-delay: .3s; }
+    .d4 { animation-delay: .45s; } .d5 { animation-delay: .55s; } .d6 { animation-delay: .65s; }
+    .d7 { animation-delay: .75s; } .d8 { animation-delay: .85s; } .d9 { animation-delay: .95s; }
+    .d10 { animation-delay: 1.05s; } .d11 { animation-delay: 1.15s; }
+
+    @keyframes rise  { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pop   { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: scale(1); } }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .pop, .blink { animation: none; }
+    }
+  </style>
+
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a1442"/>
-      <stop offset="1" stop-color="#0d0d1a"/>
+      <stop offset="0" stop-color="#151132"/>
+      <stop offset=".55" stop-color="#0E0C22"/>
+      <stop offset="1" stop-color="#0A0A16"/>
     </linearGradient>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.1" fill="#3a3478" fill-opacity="0.55"/>
+
+    <radialGradient id="glowPurple">
+      <stop offset="0" stop-color="#6C63FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#6C63FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowOrange">
+      <stop offset="0" stop-color="#F97316" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity=".05"/>
     </pattern>
+    <radialGradient id="fade" cx=".45" cy=".35" r=".75">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="860" height="320" fill="url(#fade)"/>
+    </mask>
+
+    <clipPath id="card">
+      <rect width="860" height="320" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="380" y1="0" x2="545" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#B4AEFF"/>
+      <stop offset=".5" stop-color="#6C63FF"/>
+      <stop offset="1" stop-color="#F97316"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;165 0;0 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B84FF"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="tileShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".35"/>
+      <stop offset=".55" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- typing paths: text appears glyph-by-glyph as each path grows -->
+    <path id="t1" d="M222 192H222">
+      <animate attributeName="d" begin="0.6s" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.1125;0.2;0.23125;1"
+        values="M222 192H222;M222 192H426;M222 192H426;M222 192H222;M222 192H222"/>
+    </path>
+    <path id="t2" d="M222 192H222">
+      <animate attributeName="d" begin="0.6s" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.25;0.3625;0.45;0.48125;1"
+        values="M222 192H222;M222 192H222;M222 192H497.4;M222 192H497.4;M222 192H222;M222 192H222"/>
+    </path>
+    <path id="t3" d="M222 192H222">
+      <animate attributeName="d" begin="0.6s" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.5;0.6125;0.7;0.73125;1"
+        values="M222 192H222;M222 192H222;M222 192H507.6;M222 192H507.6;M222 192H222;M222 192H222"/>
+    </path>
+    <path id="t4" d="M222 192H222">
+      <animate attributeName="d" begin="0.6s" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.75;0.8625;0.95;0.98125;1"
+        values="M222 192H222;M222 192H222;M222 192H507.6;M222 192H507.6;M222 192H222;M222 192H222"/>
+    </path>
   </defs>
 
-  <rect width="860" height="280" rx="22" fill="url(#bg)"/>
-  <rect width="860" height="280" rx="22" fill="url(#dots)"/>
-  <rect x="0.5" y="0.5" width="859" height="279" rx="21.5" fill="none" stroke="#332d70"/>
-
-  <rect x="48" y="54" width="96" height="96" rx="24" fill="#f4f1ff"/>
-  <text x="96" y="126" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="68" font-weight="800" fill="#1a1040">G</text>
-
-  <text x="172" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" fill="#ffffff" textLength="158" lengthAdjust="spacingAndGlyphs">Hi, I'm</text>
-  <rect x="344" y="66" width="168" height="64" rx="12" fill="#6C63FF"/>
-  <text x="362" y="118" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" fill="#ffffff" textLength="132" lengthAdjust="spacingAndGlyphs">Gosa</text>
-
-  <text x="172" y="162" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#b9b5e8">Full-stack developer building real-time, AI-powered products.</text>
-
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">
-    <rect x="172" y="182" width="104" height="30" rx="8" fill="#3a3487" stroke="#6C63FF"/>
-    <text x="224" y="201">MERN stack</text>
-    <rect x="286" y="182" width="104" height="30" rx="8" fill="#1d4f91" stroke="#3b82f6"/>
-    <text x="338" y="201">TypeScript</text>
-    <rect x="400" y="182" width="140" height="30" rx="8" fill="#7a4310" stroke="#f97316"/>
-    <text x="470" y="201">AI integrations</text>
-    <rect x="550" y="182" width="96" height="30" rx="8" fill="#7d2438" stroke="#f43f5e"/>
-    <text x="598" y="201">Real-time</text>
+  <!-- ============ BACKGROUND ============ -->
+  <g clip-path="url(#card)">
+    <rect width="860" height="320" fill="url(#bg)"/>
+    <circle cx="140" cy="40" r="260" fill="url(#glowPurple)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="320" r="240" fill="url(#glowOrange)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-50 -30;0 0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="-20" r="220" fill="url(#glowCyan)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-40 40;0 0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <rect width="860" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
   </g>
 
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5">
-    <rect x="172" y="226" width="192" height="30" rx="8" fill="#14532d" stroke="#22c55e"/>
-    <circle cx="192" cy="241" r="4.5" fill="#4ade80"/>
-    <text x="206" y="245" font-weight="600" fill="#ffffff">Open to work</text>
-    <text x="386" y="245" fill="#8f8ac4">3rd-year engineering student · ASTU, Ethiopia</text>
+  <!-- static hairline border -->
+  <rect x=".5" y=".5" width="859" height="319" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+
+  <!-- animated comet border -->
+  <g filter="url(#glow)" fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M24 1H836A23 23 0 0 1 859 24V296A23 23 0 0 1 836 319H24A23 23 0 0 1 1 296V24A23 23 0 0 1 24 1Z"
+      pathLength="1000" stroke="#8B84FF" stroke-dasharray="70 930">
+      <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M24 1H836A23 23 0 0 1 859 24V296A23 23 0 0 1 836 319H24A23 23 0 0 1 1 296V24A23 23 0 0 1 24 1Z"
+      pathLength="1000" stroke="#F97316" stroke-dasharray="50 950">
+      <animate attributeName="stroke-dashoffset" values="500;-500" dur="7s" repeatCount="indefinite"/>
+    </path>
   </g>
 
-  <g transform="rotate(4 764 40)">
-    <rect x="696" y="24" width="136" height="32" rx="8" fill="#f97316"/>
-    <text x="764" y="45" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="13.5" font-weight="700" fill="#1a1040">gosagirma.me</text>
+  <!-- ============ WINDOW CHROME ============ -->
+  <g class="rise d1">
+    <circle cx="32" cy="29" r="5.5" fill="#FF5F57"/>
+    <circle cx="52" cy="29" r="5.5" fill="#FEBC2E"/>
+    <circle cx="72" cy="29" r="5.5" fill="#28C840"/>
+    <text x="430" y="33" text-anchor="middle" class="mono" font-size="12" fill="#6F6A9F">gosa@github: ~/profile</text>
+    <path d="M0 54H860" stroke="#FFFFFF" stroke-opacity=".06"/>
+  </g>
+
+  <!-- ============ MONOGRAM ============ -->
+  <g class="pop d2">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" repeatCount="indefinite"
+        calcMode="spline" keyTimes="0;0.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+
+      <circle cx="108" cy="150" r="70" fill="none" stroke="#8B84FF" stroke-opacity=".35" stroke-dasharray="3 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 108 150" to="360 108 150" dur="30s" repeatCount="indefinite"/>
+      </circle>
+      <g filter="url(#glow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 108 150" to="-360 108 150" dur="9s" repeatCount="indefinite"/>
+        <circle cx="178" cy="150" r="4" fill="#F97316"/>
+      </g>
+
+      <rect x="66" y="118" width="84" height="84" rx="24" fill="#6C63FF" opacity=".7" filter="url(#softGlow)"/>
+      <rect x="56" y="98" width="104" height="104" rx="28" fill="url(#tile)"/>
+      <rect x="56" y="98" width="104" height="104" rx="28" fill="url(#tileShine)"/>
+      <rect x="56.5" y="98.5" width="103" height="103" rx="27.5" fill="none" stroke="#FFFFFF" stroke-opacity=".28"/>
+      <text x="108" y="173" text-anchor="middle" class="sans" font-size="66" font-weight="800" fill="#FFFFFF">G</text>
+
+      <circle cx="152" cy="194" r="9" fill="#0E0C22"/>
+      <circle cx="152" cy="194" r="5.5" fill="none" stroke="#22C55E" stroke-width="2">
+        <animate attributeName="r" values="5.5;15" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="152" cy="194" r="5.5" fill="#22C55E"/>
+    </g>
+  </g>
+
+  <!-- ============ TEXT ============ -->
+  <text x="200" y="104" class="mono rise d2" font-size="13" fill="#8F8AC4"><tspan fill="#4ADE80">gosa</tspan><tspan fill="#6F6A9F">@</tspan><tspan fill="#A5A0FF">astu</tspan> <tspan fill="#6F6A9F">~ $</tspan> whoami</text>
+
+  <text x="198" y="156" class="sans rise d3" font-size="52" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Hi, I’m <tspan fill="url(#name)">Gosa</tspan></text>
+
+  <g class="rise d4">
+    <text x="200" y="192" class="mono" font-size="17" font-weight="700" fill="#F97316">&gt;</text>
+    <g class="mono" font-size="17" fill="#D6D3FF">
+      <text><textPath href="#t1" xlink:href="#t1" textLength="204" lengthAdjust="spacing">Full-stack developer</textPath></text>
+      <text><textPath href="#t2" xlink:href="#t2" textLength="275.4" lengthAdjust="spacing">Building real-time web apps</textPath></text>
+      <text><textPath href="#t3" xlink:href="#t3" textLength="285.6" lengthAdjust="spacing">Shipping AI-powered products</textPath></text>
+      <text><textPath href="#t4" xlink:href="#t4" textLength="285.6" lengthAdjust="spacing">Learning something new daily</textPath></text>
+    </g>
+    <rect class="blink" x="225" y="177" width="2.5" height="20" rx="1" fill="#F97316">
+      <animate attributeName="x" begin="0.6s" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.1125;0.2;0.23125;0.25;0.3625;0.45;0.48125;0.5;0.6125;0.7;0.73125;0.75;0.8625;0.95;0.98125;1"
+        values="225;429;429;225;225;500.4;500.4;225;225;510.6;510.6;225;225;510.6;510.6;225;225"/>
+    </rect>
+  </g>
+
+  <!-- ============ TECH CHIPS ============ -->
+  <g class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E6E4FF">
+    <g class="rise d5">
+      <rect x="200" y="214" width="74" height="28" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#61DAFB" stroke-opacity=".45"/>
+      <circle cx="213.5" cy="228" r="3.5" fill="#61DAFB"/>
+      <text x="243" y="232">React</text>
+    </g>
+    <g class="rise d6">
+      <rect x="284" y="214" width="88" height="28" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#6CC24A" stroke-opacity=".45"/>
+      <circle cx="297.5" cy="228" r="3.5" fill="#6CC24A"/>
+      <text x="334" y="232">Node.js</text>
+    </g>
+    <g class="rise d7">
+      <rect x="382" y="214" width="88" height="28" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#00ED64" stroke-opacity=".4"/>
+      <circle cx="395.5" cy="228" r="3.5" fill="#00ED64"/>
+      <text x="432" y="232">MongoDB</text>
+    </g>
+    <g class="rise d8">
+      <rect x="480" y="214" width="110" height="28" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3B82F6" stroke-opacity=".55"/>
+      <circle cx="493.5" cy="228" r="3.5" fill="#3B82F6"/>
+      <text x="541" y="232">TypeScript</text>
+    </g>
+    <g class="rise d9">
+      <rect x="600" y="214" width="103" height="28" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#E5E7EB" stroke-opacity=".35"/>
+      <circle cx="613.5" cy="228" r="3.5" fill="#E5E7EB"/>
+      <text x="657.5" y="232">Socket.io</text>
+    </g>
+    <g class="rise d10">
+      <rect x="713" y="214" width="103" height="28" rx="14" fill="#F97316" fill-opacity=".08" stroke="#F97316" stroke-opacity=".6"/>
+      <circle cx="726.5" cy="228" r="3.5" fill="#F97316"/>
+      <text x="770.5" y="232">AI / LLMs</text>
+    </g>
+  </g>
+
+  <!-- ============ STATUS ROW ============ -->
+  <g class="rise d11">
+    <rect x="200" y="264" width="134" height="30" rx="15" fill="#22C55E" fill-opacity=".12" stroke="#22C55E" stroke-opacity=".5"/>
+    <circle cx="217" cy="279" r="4" fill="none" stroke="#4ADE80" stroke-width="1.5">
+      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="217" cy="279" r="4" fill="#4ADE80"/>
+    <text x="229" y="283.5" class="mono" font-size="12.5" font-weight="600" fill="#DCFCE7">Open to work</text>
+    <text x="350" y="283.5" class="mono" font-size="12.5" fill="#8F8AC4">3rd-year engineering student <tspan fill="#F97316">·</tspan> ASTU, Ethiopia</text>
+  </g>
+
+  <!-- ============ REAL-TIME ORBIT ============ -->
+  <g class="rise d6">
+    <circle cx="752" cy="145" r="44" fill="url(#glowPurple)"/>
+    <circle cx="752" cy="145" r="62" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-dasharray="2 6"/>
+    <circle cx="752" cy="145" r="38" fill="none" stroke="#FFFFFF" stroke-opacity=".11"/>
+
+    <circle cx="752" cy="145" r="19" fill="none" stroke="#8B84FF" stroke-width="1.5" opacity="0">
+      <animate attributeName="r" values="19;62" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;0" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="752" cy="145" r="19" fill="none" stroke="#8B84FF" stroke-width="1.5" opacity="0">
+      <animate attributeName="r" values="19;62" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;0" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="752" cy="145" r="19" fill="#141033" stroke="#8B84FF" stroke-width="1.5"/>
+    <text x="752" y="149.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#C9C5FF">&lt;/&gt;</text>
+
+    <g filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 752 145" to="360 752 145" dur="6s" repeatCount="indefinite"/>
+      <circle cx="790" cy="145" r="4.5" fill="#F97316"/>
+    </g>
+    <g filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 752 145" to="-360 752 145" dur="11s" repeatCount="indefinite"/>
+      <circle cx="752" cy="83" r="5" fill="#22D3EE"/>
+      <circle cx="752" cy="207" r="3.5" fill="#F43F5E"/>
+    </g>
+  </g>
+
+  <!-- ============ STICKER ============ -->
+  <g class="pop d8">
+    <g transform="rotate(5 766 40)">
+      <animateTransform attributeName="transform" type="rotate" values="4 766 40;7 766 40;4 766 40" dur="5s" repeatCount="indefinite"/>
+      <rect x="702" y="28" width="132" height="32" rx="9" fill="#000000" opacity=".35"/>
+      <rect x="700" y="24" width="132" height="32" rx="9" fill="#F97316"/>
+      <text x="766" y="45" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#1A1040">gosagirma.me</text>
+    </g>
   </g>
 </svg>
