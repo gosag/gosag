@@ -13,18 +13,6 @@
 
 <br/>
 
-```ts
-const gosa = {
-  role:       "Full-stack developer",
-  education:  "3rd-year Engineering @ ASTU",
-  location:   "Ethiopia",
-  stack:      ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Socket.io"],
-  focus:      ["real-time apps", "AI integrations", "clean, fast UX"],
-  status:     "open to work",
-  reachMe:    "gosagirma441@gmail.com",
-};
-```
-
 <div align="center">
 
 <br/>
