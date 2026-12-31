@@ -35,13 +35,6 @@
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gosag/gosag/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gosag/gosag/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
-</picture>
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=gosag&label=Profile%20views&color=6C63FF&style=flat-square" alt="Profile views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E0C22,50:1a1442,100:6C63FF&height=120&section=footer&text=Let's%20build%20something%20great&fontSize=20&fontColor=C9C5FF&fontAlignY=72&animation=fadeIn" alt="" width="100%" />
